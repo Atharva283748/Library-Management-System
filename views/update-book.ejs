@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <!-- Bootstrap CSS v5.3.8 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+    </head>
+
+    <body>
+        <header>
+            <!-- place navbar here -->
+        </header>
+        <main>
+            <div
+                class="container rounded border shadow mt-4 p-4 col-6"
+            >
+                <center><h1 class="mt-4">Update Book</h1></center>
+                <form action="http://localhost:3000/book/update/<%=book.id%>?_method=patch" method="post">
+                    <div class="mb-3">
+                        <label for="" class="form-label">Title</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                            value="<%= book.title  %>"
+                            disabled
+                        />
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="" class="form-label">Author</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                            value="<%= book.author  %>"
+                            disabled
+                        />
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="" class="form-label">Category</label>
+                        <select
+                            class="form-select form-select-lg"
+                            id=""
+                            disabled
+                        >
+                            <option selected>value="<%= book.category  %>"</option>
+                            
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="" class="form-label">ISBN</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                            value="<%= book.isbn  %>"
+                            disabled
+                        />
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="" class="form-label">Publication Year</label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                            value="<%= book.publicationYear%>"
+                            disabled
+                        />
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="" class="form-label">quantity</label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="quantity"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                            value="<%= book.quantity%>"
+                            
+                        />
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="" class="form-label">Available Copies</label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            name="copies"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                            value="<%= book.availableCopies%>"
+                        />
+                    </div>
+
+                    <center>                    
+                        <button
+                        type="submit"
+                        class="btn btn-primary"
+                    >
+                        Update
+                    </button>
+                </center>
+
+
+                    
+                    
+                </form>
+            </div>
+
+        </main>
+        <footer>
+            <!-- place footer here -->
+        </footer>
+        <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
